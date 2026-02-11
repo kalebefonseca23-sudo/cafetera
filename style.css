@@ -1,0 +1,162 @@
+@font-face {
+    font-family: inter;
+    src: url("./assents/font/Inter-VariableFont_opsz\,wght.ttf");
+}
+
+* {
+    padding: 0%;
+    margin: 0%;
+    font-family: inter;
+
+}
+
+* {
+    padding: 0%;
+    margin: 0%;
+}
+
+li a {
+    text-decoration: none;
+    color: white;
+    font-size: 25px;
+    padding: 20px;
+}
+
+ul {
+    display: flex;
+    /*ativa a propriedade de alinhamento*/
+    flex-direction: row;
+    /*coloca os elementos na horizontal*/
+}
+
+li {
+    list-style: none;
+    /*remove os pontos das lista*/
+}
+nav {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    padding: 10px;
+    background-color: #6F300E;
+    height: 50px;
+}
+.caixa-ti{
+    display: flex;
+    flex-direction: row;
+    color: white;
+    font-size: 30px;
+    gap: 10px
+    ;
+}
+.iconf{
+    color: white;
+    font-size: 30px;
+
+}
+.banner {
+    height: 800px;
+    width: 2000px;
+    background-image: url("./assents/Banner.jpg");
+    /*ele adiciona uma imagem como fundo*/
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    padding: 10px; 
+    justify-content: center;
+    align-items: center;
+
+}
+.titúlo-banner {
+    font-size: 40px;
+    font-weight: bold;
+    color: #ffff;
+     display: flex;
+    align-items: center;
+    padding: 10px;
+}
+
+.section-banner {
+     display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.sub-titúlo {
+    color: #ffff;
+    font-size: 20px;
+}
+.btn {
+    width: 130px;
+    padding: 15px;
+    border-radius: 10px;
+    background-color: #EB662B;
+    border: px solid #EB662B;
+    color: aliceblue;
+}
+
+.btn:hover {
+    background-color: #772806;
+}
+.caixa-btn{
+     display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+.titulo-info {
+    color: rgb(105, 68, 18);
+    font-size: 40px;
+    font-weight: lighter;
+padding:40px;
+}
+
+.texto-info {
+    font-size: 20px;
+    width: 900px;
+}
+.bt {
+  width: 130px;
+    padding: 15px;
+    border-radius: 10px;
+    background-color: rgb(255, 255, 255);
+}
+.bts{
+   width: 130px;
+    padding: 15px;
+    border-radius: 10px;
+    background-color: #EB662B;
+    border: 0px solid #000000;
+    color: rgb(0, 0, 0);
+}
+.bt:hover {
+    background-color: rgb(255, 255, 0);
+
+}
+.bts:hover {
+    background-color: rgb(255, 255, 0);
+
+}
+
+.Productos{
+     display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 50px;
+}
+
+
+ 
+ 
+
+
